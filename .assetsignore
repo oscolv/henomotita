@@ -6,6 +6,5 @@ node_modules/
 *.py
 *.toml
 *.md
-_redirects
 .assetsignore
 .gitignore
