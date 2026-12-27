@@ -25,11 +25,61 @@
   // ─── Menú en celular ───
   var menuBtn = document.getElementById('menu-boton');
   var menu = document.getElementById('menu');
-  menuBtn.addEventListener('click', function () {
-    var abierto = menu.classList.toggle('abierto');
+  function mostrarMenu(abierto) {
+    menu.classList.toggle('abierto', abierto);
     menuBtn.setAttribute('aria-expanded', String(abierto));
     menuBtn.textContent = abierto ? 'Cerrar' : 'Menú';
+  }
+  menuBtn.addEventListener('click', function () {
+    mostrarMenu(!menu.classList.contains('abierto'));
   });
+  document.addEventListener('keydown', function (ev) {
+    if (ev.key === 'Escape' && menu.classList.contains('abierto')) {
+      mostrarMenu(false);
+      menuBtn.focus();
+    }
+  });
+  document.addEventListener('click', function (ev) {
+    if (!ev.target.closest('.barra')) mostrarMenu(false);
+  });
+
+  // ─── Volver arriba ───
+  var arriba = document.createElement('a');
+  arriba.className = 'arriba';
+  arriba.href = '#contenido';
+  arriba.hidden = true;
+  arriba.setAttribute('aria-label', 'Volver arriba');
+  arriba.innerHTML = '<svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M10 18V3M3 10l7-7 7 7"/></svg>';
+  document.body.appendChild(arriba);
+  var ultimo = window.scrollY;
+  window.addEventListener('scroll', function () {
+    var y = window.scrollY;
+    arriba.hidden = y < window.innerHeight * 2;
+    if (Math.abs(y - ultimo) < 8) return;
+    document.body.classList.toggle('bajando', y > ultimo && y > 120 && !menu.classList.contains('abierto'));
+    ultimo = y;
+  }, { passive: true });
+
+  // ─── Índice de la página: marca la sección que se está leyendo ───
+  var indice = document.querySelector('.indice .ancho');
+  if (indice) {
+    var enlaces = Array.prototype.slice.call(indice.querySelectorAll('a'));
+    var marcar = function () {
+      var actual = null;
+      enlaces.forEach(function (a) {
+        if (document.getElementById(a.hash.slice(1)).getBoundingClientRect().top < 180) actual = a;
+      });
+      enlaces.forEach(function (a) {
+        if (a !== actual) a.removeAttribute('aria-current');
+        else if (!a.hasAttribute('aria-current')) {
+          a.setAttribute('aria-current', 'true');
+          indice.scrollTo({ left: a.offsetLeft - indice.offsetLeft - 24 });
+        }
+      });
+    };
+    window.addEventListener('scroll', marcar, { passive: true });
+    marcar();
+  }
 
   // Marca como oprimido solo uno de los botones del grupo
   function elegir(botones, elegido) {
@@ -104,6 +154,7 @@
     form.addEventListener('submit', function (ev) {
       ev.preventDefault();
       error.textContent = '';
+      form.querySelectorAll('[aria-invalid]').forEach(function (c) { c.removeAttribute('aria-invalid'); });
 
       var nombre = campo('nombre').value.trim();
       var municipio = campo('municipio').value;
@@ -114,6 +165,8 @@
         : null;
       if (falla) {
         error.textContent = falla[1];
+        campo(falla[0]).setAttribute('aria-invalid', 'true');
+        campo(falla[0]).setAttribute('aria-describedby', 'form-error');
         campo(falla[0]).focus();
         return;
       }
@@ -145,7 +198,9 @@
           if (res.success !== 'true' && res.success !== true) throw new Error('Error al enviar');
           document.getElementById('success-muni').textContent = municipio;
           form.hidden = true;
-          document.getElementById('form-success').hidden = false;
+          var exito = document.getElementById('form-success');
+          exito.hidden = false;
+          exito.focus();
         })
         .catch(function () {
           enviar.disabled = false;

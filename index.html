@@ -3,9 +3,22 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Heno Motita · Valle del Mezquital — Control y Prevención</title>
-<meta name="description" content="Guía científica para el control y prevención del heno motita (Tillandsia recurvata) en el Valle del Mezquital. Tula · Tepeji · Ixmiquilpan · Cardonal · Tecozautla.">
+<title>Heno motita: cómo reconocerlo y quitarlo</title>
+<meta name="description" content="Guía para reconocer, quitar y prevenir el heno motita en el Valle del Mezquital. Toma una foto y conoce qué tan infestado está tu árbol.">
 <link rel="canonical" href="https://henomotita.mx/">
+<meta name="theme-color" content="#F6C62F">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Heno Motita">
+<meta property="og:locale" content="es_MX">
+<meta property="og:title" content="Heno motita: cómo reconocerlo y quitarlo">
+<meta property="og:description" content="Guía para reconocer, quitar y prevenir el heno motita en el Valle del Mezquital. Toma una foto y conoce qué tan infestado está tu árbol.">
+<meta property="og:url" content="https://henomotita.mx/">
+<meta property="og:image" content="https://henomotita.mx/images/compartir.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Mezquite ilustrado con bolas de heno motita en sus ramas">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="apple-touch-icon" href="/images/icono-180.png">
 <link rel="icon" type="image/svg+xml" href="/images/ilustraciones/logo.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -13,24 +26,28 @@
 <link rel="stylesheet" href="/css/sitio.css">
 </head>
 <body class="sitio portada">
+<a class="saltar" href="#contenido">Saltar al contenido</a>
 <header class="barra">
   <div class="barra-fila">
     <a href="/" class="marca"><img src="/images/ilustraciones/logo.svg" width="38" height="38" alt=""><span>Heno Motita<small>Valle del Mezquital</small></span></a>
     <nav id="menu" class="nav" aria-label="Principal">
       <a href="/que-es">Qué es</a>
       <a href="/control">Cómo quitarlo</a>
+      <a href="/prevencion" class="solo-menu">Prevención</a>
       <a href="/brigadas">Brigadas</a>
       <a href="/decreto">Decreto</a>
+      <a href="/preguntas" class="solo-menu">Preguntas</a>
       <a href="/referencias">Referencias</a>
+      <a href="/unete" class="solo-menu">Únete</a>
     </nav>
     <button id="menu-boton" class="menu-boton" type="button" aria-expanded="false" aria-controls="menu">Menú</button>
     <a class="cta" href="https://app.henomotita.mx">Clasificar</a>
   </div>
 </header>
 
-<main>
+<main id="contenido">
 <section id="inicio" class="hero">
-  <img class="hero-valle" src="/images/ilustraciones/valle.svg" alt="">
+  <img class="hero-valle" src="/images/ilustraciones/valle.svg" alt="" width="2000" height="420">
   <div class="ancho hero-cols">
     <div class="hero-texto">
       <h1>¿Tu mezquite tiene heno motita?</h1>
@@ -43,14 +60,14 @@
     </div>
     <!-- Cada capa se muestra según el nivel elegido: data-min y data-max (0 a 4) -->
     <div id="arbol" class="hero-arbol" role="img" aria-label="Mezquite ilustrado con infestación: Moderada">
-      <img src="/images/ilustraciones/arbol.svg" alt="">
-      <img src="/images/ilustraciones/hoja-a.svg" alt="">
-      <img data-max="3" src="/images/ilustraciones/hoja-b.svg" alt="">
-      <img data-max="2" src="/images/ilustraciones/hoja-c.svg" alt="">
-      <img data-min="1" src="/images/ilustraciones/motas-1.svg" alt="">
-      <img data-min="2" src="/images/ilustraciones/motas-2.svg" alt="">
-      <img class="oculta" data-min="3" src="/images/ilustraciones/motas-3.svg" alt="">
-      <img class="oculta" data-min="4" src="/images/ilustraciones/motas-4.svg" alt="">
+      <img src="/images/ilustraciones/arbol.svg" alt="" width="1000" height="740">
+      <img src="/images/ilustraciones/hoja-a.svg" alt="" width="1000" height="740">
+      <img data-max="3" src="/images/ilustraciones/hoja-b.svg" alt="" width="1000" height="740">
+      <img data-max="2" src="/images/ilustraciones/hoja-c.svg" alt="" width="1000" height="740">
+      <img data-min="1" src="/images/ilustraciones/motas-1.svg" alt="" width="1000" height="740">
+      <img data-min="2" src="/images/ilustraciones/motas-2.svg" alt="" width="1000" height="740">
+      <img class="oculta" data-min="3" src="/images/ilustraciones/motas-3.svg" alt="" width="1000" height="740">
+      <img class="oculta" data-min="4" src="/images/ilustraciones/motas-4.svg" alt="" width="1000" height="740">
     </div>
   </div>
 </section>
@@ -60,11 +77,11 @@
     <div>
       <h2>¿Cuánto cubre las ramas? Toca y compara con tu árbol</h2>
       <div id="niveles" class="niveles-botones">
-        <button type="button" aria-pressed="false" aria-label="Sin infestación, 0 % de las ramas" data-nombre="Sin infestación" data-texto="No se ve heno motita. Regístralo también: saber qué árboles están limpios ayuda a leer el mapa.">0 %</button>
-        <button type="button" aria-pressed="false" aria-label="Leve, 1–25 % de las ramas" data-nombre="Leve" data-texto="Bolas aisladas en pocas ramas y el follaje completo. Regístralo y vuelve a revisarlo en 4 a 6 meses.">1–25 %</button>
-        <button type="button" aria-pressed="true" aria-label="Moderada, 25–50 % de las ramas" data-nombre="Moderada" data-texto="Varias ramas con heno, visible a distancia. Es buen momento para programar el retiro a mano.">25–50 %</button>
-        <button type="button" aria-pressed="false" aria-label="Severa, 50–75 % de las ramas" data-nombre="Severa" data-texto="Ya pasó el punto en que mueren brotes. Dale prioridad y trabaja con gente capacitada.">50–75 %</button>
-        <button type="button" aria-pressed="false" aria-label="Muy severa, más de 75 % de las ramas" data-nombre="Muy severa" data-texto="Los árboles más infestados sueltan la mayoría de las semillas. Este va primero, con apoyo de una brigada.">Más de 75 %</button>
+        <button type="button" aria-pressed="false" aria-label="Sin infestación, 0 % de las ramas" data-nombre="Sin infestación" data-texto="No se ve heno motita. Regístralo también: saber qué árboles están limpios ayuda a leer el mapa.">0&nbsp;%</button>
+        <button type="button" aria-pressed="false" aria-label="Leve, 1–25 % de las ramas" data-nombre="Leve" data-texto="Bolas aisladas en pocas ramas y el follaje completo. Regístralo y vuelve a revisarlo en 4 a 6 meses.">1–25&nbsp;%</button>
+        <button type="button" aria-pressed="true" aria-label="Moderada, 25–50 % de las ramas" data-nombre="Moderada" data-texto="Varias ramas con heno, visible a distancia. Es buen momento para programar el retiro a mano.">25–50&nbsp;%</button>
+        <button type="button" aria-pressed="false" aria-label="Severa, 50–75 % de las ramas" data-nombre="Severa" data-texto="Ya pasó el punto en que mueren brotes. Dale prioridad y trabaja con gente capacitada.">50–75&nbsp;%</button>
+        <button type="button" aria-pressed="false" aria-label="Muy severa, más de 75 % de las ramas" data-nombre="Muy severa" data-texto="Los árboles más infestados sueltan la mayoría de las semillas. Este va primero, con apoyo de una brigada.">Más de 75&nbsp;%</button>
       </div>
     </div>
     <div class="niveles-detalle" aria-live="polite">
@@ -77,7 +94,7 @@
 <section id="reconocer" class="seccion musgo">
   <div class="ancho cols cols-foto">
     <figure>
-      <img src="/images/ejemplar.webp" alt="Heno motita: una bola de hojas grises enredadas de la que cuelgan tallos con cápsulas cafés">
+      <img src="/images/ejemplar.webp" alt="Heno motita: una bola de hojas grises enredadas de la que cuelgan tallos con cápsulas cafés" width="552" height="452" loading="lazy">
       <figcaption><i>Tillandsia recurvata</i> con las cápsulas abiertas</figcaption>
     </figure>
     <div>
@@ -113,11 +130,11 @@
 <section id="quitar" class="seccion sol">
   <div class="ancho">
     <h2>Quítalo a mano, sin cortar la rama</h2>
-    <p class="quitar-lead">Necesitas una varilla corrugada de 3/8" y de 2 a 3 metros, con la punta doblada en gancho. Usa guantes, lentes y manga larga.</p>
+    <p class="quitar-lead">Necesitas una varilla corrugada de 3/8″ y de 2 a 3 metros, con la punta doblada en gancho. Usa guantes, lentes y manga larga.</p>
     <ol class="retiro">
-      <li><img src="/images/ilustraciones/paso-1.svg" alt="Gancho de varilla entre la rama y la bola de heno"><h3>Engancha</h3><p>Mete la punta entre la bola y la rama.</p></li>
-      <li><img src="/images/ilustraciones/paso-2.svg" alt="La bola se desprende de la rama al girar la varilla"><h3>Gira y desprende</h3><p>Tuerce hasta que se suelte. La rama queda entera.</p></li>
-      <li><img src="/images/ilustraciones/paso-3.svg" alt="Bolsa de plástico cerrada con bolas de heno dentro"><h3>Embolsa de inmediato</h3><p>Cierra bien la bolsa: ya desprendido sigue vivo hasta 6 meses.</p></li>
+      <li><img src="/images/ilustraciones/paso-1.svg" alt="Gancho de varilla entre la rama y la bola de heno" width="400" height="290" loading="lazy"><h3>Engancha</h3><p>Mete la punta entre la bola y la rama.</p></li>
+      <li><img src="/images/ilustraciones/paso-2.svg" alt="La bola se desprende de la rama al girar la varilla" width="400" height="290" loading="lazy"><h3>Gira y desprende</h3><p>Tuerce hasta que se suelte. La rama queda entera.</p></li>
+      <li><img src="/images/ilustraciones/paso-3.svg" alt="Bolsa de plástico cerrada con bolas de heno dentro" width="400" height="290" loading="lazy"><h3>Embolsa de inmediato</h3><p>Cierra bien la bolsa: ya desprendido sigue vivo hasta 6 meses.</p></li>
     </ol>
     <div class="peligro oscuro">
       <p><b>No lo hagas solo</b> si el árbol es alto, si hay cables o tránsito cerca, o si las ramas están secas y quebradizas.</p>
@@ -134,7 +151,7 @@
       <div class="cifras">
         <p><b>1,200 ha</b>afectadas en la zona Tula-Tepeji (CONAFOR, 2018)</p>
         <p><b>36,637 ha</b>en 8 municipios forman la Zona de Restauración Ecológica (<a href="https://dof.gob.mx/nota_detalle.php?codigo=5739811&amp;fecha=26/09/2024">DOF, 2024</a>). <a href="/decreto">Leer el decreto</a></p>
-        <p><b class="buena">86 %</b>menos infestación con manejo silvícola (INIFAP, 2016)</p>
+        <p><b class="buena">86&nbsp;%</b>menos infestación con manejo silvícola (INIFAP, 2016)</p>
       </div>
     </div>
     <div class="dudas">
@@ -152,14 +169,14 @@
   <div class="ancho">
     <h2>La guía completa</h2>
     <div class="guia">
-      <a href="/que-es"><b>Qué es y cómo daña</b>Su biología, cómo se dispersa, a qué árboles ataca y qué les hace.</a>
-      <a href="/control"><b>Métodos de control</b>Varilla, poda, bicarbonato, calendario, manejo silvícola y medidas de seguridad.</a>
-      <a href="/prevencion"><b>Prevención y errores</b>Los 5 pilares para evitar que regrese y los errores que echan a perder una campaña.</a>
-      <a href="/brigadas"><b>Guía para brigadas</b>Guía rápida, niveles de infestación, protocolo completo y taller en PDF.</a>
-      <a href="/decreto"><b>Decreto ZRE</b>Los artículos del decreto federal que ordena controlar el heno, con su mapa.</a>
-      <a href="/preguntas"><b>Preguntas frecuentes</b>Respuestas completas a las dudas más comunes.</a>
-      <a href="/referencias"><b>Referencias</b>Los artículos científicos e informes que respaldan la guía, con enlaces.</a>
-      <a href="/unete"><b>Únete a la brigada</b>Formas de participar y registro.</a>
+      <a href="/que-es"><b>Qué es y cómo daña</b>Cómo es la planta, cómo se propaga y qué les hace a los árboles.</a>
+      <a href="/control"><b>Cómo quitarlo</b>Varilla, poda, bicarbonato y manejo de predios, con calendario y medidas de seguridad.</a>
+      <a href="/prevencion"><b>Prevención y errores</b>Cinco acciones para que no regrese y ocho errores comunes.</a>
+      <a href="/brigadas"><b>Guía para brigadas</b>Qué llevar, qué árbol va primero y cómo trabajar en campo.</a>
+      <a href="/decreto"><b>El decreto</b>Los artículos que obligan a controlar el heno motita y su mapa.</a>
+      <a href="/preguntas"><b>Preguntas frecuentes</b>Diez dudas comunes, con respuestas cortas.</a>
+      <a href="/referencias"><b>Referencias</b>Los estudios y documentos que consultamos.</a>
+      <a href="/unete"><b>Únete a una brigada</b>Formas de ayudar y registro.</a>
     </div>
   </div>
 </section>
@@ -181,21 +198,23 @@
 
 <footer class="oscuro pie-sitio"><div class="ancho">
 <div class="pie-cols"><div><p class="pie-marca">Heno Motita</p>
-<p>Guía científica de referencia para el control y prevención de <em>Tillandsia recurvata</em> en el Valle del Mezquital, Hidalgo, México. Información con respaldo en publicaciones científicas revisadas por pares.</p>
-<p>Para intervenciones en áreas forestales, consultar a CONAFOR Hidalgo — Gerencia de Sanidad Forestal.</p></div>
-<nav aria-label="Toda la guía">
+<p>Guía para reconocer, controlar y prevenir <em>Tillandsia recurvata</em> en el Valle del Mezquital, Hidalgo.</p>
+<p>No sustituye la asesoría técnica de CONAFOR o INIFAP. Antes de intervenir en áreas forestales, consulta a la Gerencia de Sanidad Forestal de CONAFOR Hidalgo.</p></div>
+<nav aria-label="Guía"><h2>Guía</h2>
 <a href="/que-es">Qué es y cómo daña</a>
-<a href="/control">Métodos de control</a>
+<a href="/control">Cómo quitarlo</a>
 <a href="/prevencion">Prevención y errores</a>
-<a href="/brigadas">Guía para brigadas</a>
-<a href="/decreto">Decreto ZRE</a>
-<a href="/preguntas">Preguntas frecuentes</a>
-<a href="/referencias">Referencias</a>
-<a href="/unete">Únete a la brigada</a>
+<a href="/preguntas">Preguntas frecuentes</a></nav>
+<nav aria-label="Brigadas y mapa"><h2>Participa</h2>
+<a href="https://app.henomotita.mx">Clasificar mi planta</a>
 <a href="https://app.henomotita.mx/mapa">Mapa público</a>
-<a href="/taller-01-heno-motita.pdf">Taller en PDF</a>
-</nav></div>
-<p class="pie-legal">Información basada en evidencia científica. Actualizado 2026. <strong>No sustituye asesoría técnica de CONAFOR o INIFAP.</strong> Versión de la guía: abril 2026 · Última actualización editorial: 27 de abril de 2026.</p>
+<a href="/brigadas">Guía para brigadas</a>
+<a href="/unete">Únete a una brigada</a></nav>
+<nav aria-label="Documentos"><h2>Documentos</h2>
+<a href="/decreto">El decreto</a>
+<a href="/referencias">Referencias</a>
+<a href="/taller-01-heno-motita.pdf">Taller en PDF</a></nav></div>
+<p class="pie-legal">Última actualización: diciembre de 2026.</p>
 </div></footer>
 <script src="/js/sitio.js"></script>
 <script data-goatcounter="https://henomotita.goatcounter.com/count"
