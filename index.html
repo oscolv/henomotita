@@ -30,17 +30,18 @@
 <header class="barra">
   <div class="barra-fila">
     <a href="/" class="marca"><img src="/images/ilustraciones/logo.svg" width="38" height="38" alt=""><span>Heno Motita<small>Valle del Mezquital</small></span></a>
+    <button id="menu-boton" class="menu-boton" type="button" aria-expanded="false" aria-controls="menu">Menú</button>
     <nav id="menu" class="nav" aria-label="Principal">
       <a href="/que-es">Qué es</a>
       <a href="/control">Cómo quitarlo</a>
-      <a href="/prevencion" class="solo-menu">Prevención</a>
+      <a href="/prevencion">Prevención</a>
       <a href="/brigadas">Brigadas</a>
       <a href="/decreto">Decreto</a>
-      <a href="/preguntas" class="solo-menu">Preguntas</a>
+      <a href="/preguntas">Preguntas</a>
       <a href="/referencias">Referencias</a>
-      <a href="/unete" class="solo-menu">Únete</a>
+      <a href="/unete">Únete</a>
+      <a href="https://app.henomotita.mx/mapa" class="solo-menu">Mapa público</a>
     </nav>
-    <button id="menu-boton" class="menu-boton" type="button" aria-expanded="false" aria-controls="menu">Menú</button>
     <a class="cta" href="https://app.henomotita.mx">Clasificar</a>
   </div>
 </header>
@@ -56,7 +57,7 @@
         <a class="cta grande" href="https://app.henomotita.mx"><svg width="26" height="26" viewBox="0 0 26 26" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h5l2-3h6l2 3h5v13H3z"/><circle cx="13" cy="14" r="4"/></svg>Clasificar mi planta</a>
         <a class="enlace" href="#reconocer">No sé cómo se ve</a>
       </div>
-      <p class="hero-nota">Sin registro y anónimo.</p>
+      <p class="hero-nota">No pide nombre ni correo. Al publicar, la foto y la ubicación del árbol quedan visibles en el <a href="https://app.henomotita.mx/mapa">mapa público</a>.</p>
     </div>
     <!-- Cada capa se muestra según el nivel elegido: data-min y data-max (0 a 4) -->
     <div id="arbol" class="hero-arbol" role="img" aria-label="Mezquite ilustrado con infestación: Moderada">
@@ -75,18 +76,19 @@
 <section class="niveles verde oscuro" aria-label="Niveles de infestación">
   <div class="ancho cols">
     <div>
-      <h2>¿Cuánto cubre las ramas? Toca y compara con tu árbol</h2>
+      <h2>¿Cuántas ramas tienen heno? Toca y compara con tu árbol</h2>
       <div id="niveles" class="niveles-botones">
-        <button type="button" aria-pressed="false" aria-label="Sin infestación, 0 % de las ramas" data-nombre="Sin infestación" data-texto="No se ve heno motita. Regístralo también: saber qué árboles están limpios ayuda a leer el mapa.">0&nbsp;%</button>
-        <button type="button" aria-pressed="false" aria-label="Leve, 1–25 % de las ramas" data-nombre="Leve" data-texto="Bolas aisladas en pocas ramas y el follaje completo. Regístralo y vuelve a revisarlo en 4 a 6 meses.">1–25&nbsp;%</button>
-        <button type="button" aria-pressed="true" aria-label="Moderada, 25–50 % de las ramas" data-nombre="Moderada" data-texto="Varias ramas con heno, visible a distancia. Es buen momento para programar el retiro a mano.">25–50&nbsp;%</button>
-        <button type="button" aria-pressed="false" aria-label="Severa, 50–75 % de las ramas" data-nombre="Severa" data-texto="Ya pasó el punto en que mueren brotes. Dale prioridad y trabaja con gente capacitada.">50–75&nbsp;%</button>
-        <button type="button" aria-pressed="false" aria-label="Muy severa, más de 75 % de las ramas" data-nombre="Muy severa" data-texto="Los árboles más infestados sueltan la mayoría de las semillas. Este va primero, con apoyo de una brigada.">Más de 75&nbsp;%</button>
+        <button type="button" aria-pressed="false" aria-label="Sin infestación, 0 % de las ramas con heno" data-nombre="Sin infestación" data-texto="No se ve heno motita. Regístralo también: saber qué árboles están limpios ayuda a leer el mapa.">0&nbsp;%</button>
+        <button type="button" aria-pressed="false" aria-label="Leve, 1–25 % de las ramas con heno" data-nombre="Leve" data-texto="Bolas aisladas en pocas ramas y el follaje completo. Regístralo y vuelve a revisarlo en 4 a 6 meses.">1–25&nbsp;%</button>
+        <button type="button" aria-pressed="true" aria-label="Moderada, 26–50 % de las ramas con heno" data-nombre="Moderada" data-texto="Varias ramas con heno, visible a distancia. Es buen momento para programar el retiro a mano.">26–50&nbsp;%</button>
+        <button type="button" aria-pressed="false" aria-label="Severa, 51–75 % de las ramas con heno" data-nombre="Severa" data-texto="Más de la mitad de las ramas tiene heno. Dale prioridad y trabaja con gente capacitada.">51–75&nbsp;%</button>
+        <button type="button" aria-pressed="false" aria-label="Muy severa, más de 75 % de las ramas con heno" data-nombre="Muy severa" data-texto="Casi todo el árbol tiene heno y suelta semillas hacia los demás. Este va primero, con gente capacitada.">Más de 75&nbsp;%</button>
       </div>
     </div>
-    <div class="niveles-detalle" aria-live="polite">
+    <div class="niveles-detalle" >
       <p id="nivel-nombre" class="niveles-nombre">Moderada</p>
-      <p id="nivel-texto">Varias ramas con heno, visible a distancia. Es buen momento para programar el retiro a mano.</p>
+      <p id="nivel-texto" aria-live="polite">Varias ramas con heno, visible a distancia. Es buen momento para programar el retiro a mano.</p>
+      <p class="niveles-accion"><a class="enlace" href="https://app.henomotita.mx">¿No sabes cuál es? Clasifícalo con una foto</a></p>
     </div>
   </div>
 </section>
@@ -102,9 +104,9 @@
       <dl class="rasgos">
         <div><dt>Mide de 2 a 10 cm</dt><dd>Las hojas son delgadas, rizadas y de color gris verdoso. También le dicen paxtle o gallitos.</dd></div>
         <div><dt>Le cuelgan cápsulas cafés</dt><dd>Al abrirse sueltan semillas plumosas que se lleva el viento.</dd></div>
-        <div><dt>No tiene raíces que alimenten a la planta</dt><dd>Vive sobre el árbol, no de su savia. El daño llega cuando se acumula: con cerca de la mitad de las ramas cubiertas, la muerte de brotes ya es significativa.</dd></div>
+        <div><dt>No tiene raíces que alimenten a la planta</dt><dd>Vive sobre el árbol, no de su savia. El daño llega cuando se acumula: si cubre la mitad de una rama o más, los brotes de esa rama empiezan a morir.</dd></div>
       </dl>
-      <p class="rasgos-mas"><a class="enlace" href="/que-es">Leer más sobre su biología y el daño que causa</a></p>
+      <p class="rasgos-mas"><a class="boton" href="https://app.henomotita.mx">Clasificar mi planta</a><a class="enlace" href="/que-es">Leer más sobre su biología y el daño que causa</a></p>
       <p class="fuente">Fuente del umbral de daño: <a href="https://doi.org/10.1016/j.jaridenv.2014.01.012">Flores-Palacios y colaboradores, 2014</a></p>
     </div>
   </div>
@@ -112,17 +114,18 @@
 
 <section id="cuando" class="seccion">
   <div class="ancho">
-    <h2>De enero a abril es cuando más rinde quitarlo</h2>
+    <h2>Empieza en enero, antes de que suelte semillas</h2>
+    <p class="epocas-ayuda">Elige una época para ver qué hacer. El mes con círculo es el actual.</p>
     <!-- data-inicio es el primer mes de la época (0 = enero) -->
-    <div id="epocas" class="epocas">
-      <button type="button" aria-pressed="true" aria-label="Enero a abril: La mejor ventana" data-inicio="0" data-meses="Enero a abril" data-titulo="La mejor ventana" data-texto="Es temporada seca, las semillas todavía no se sueltan y el bicarbonato funciona mejor. Concentra aquí el retiro."><span>E</span><span>F</span><span>M</span><span>A</span></button>
-      <button type="button" aria-pressed="false" aria-label="Mayo y junio: Segunda oportunidad" data-inicio="4" data-meses="Mayo y junio" data-titulo="Segunda oportunidad" data-texto="Todavía puedes retirar heno antes de que florezca."><span>M</span><span>J</span></button>
-      <button type="button" aria-pressed="false" aria-label="Julio a septiembre: Solo mapea" data-inicio="6" data-meses="Julio a septiembre" data-titulo="Solo mapea" data-texto="La lluvia diluye lo que apliques. Aprovecha para tomar fotos y ubicar los árboles más cargados."><span>J</span><span>A</span><span>S</span></button>
-      <button type="button" aria-pressed="false" aria-label="Octubre a diciembre: Prepara la campaña" data-inicio="9" data-meses="Octubre a diciembre" data-titulo="Prepara la campaña" data-texto="Revisa cómo quedaron los árboles, consigue el material y organiza la brigada para enero."><span>O</span><span>N</span><span>D</span></button>
+    <div id="epocas" class="epocas" role="group" aria-label="Épocas del año">
+      <button type="button" aria-pressed="true" data-inicio="0" data-meses="Enero a abril" data-titulo="La mejor ventana" data-texto="Es temporada seca y las cápsulas se abren sobre todo entre febrero y abril: cuanto antes lo quites, menos semillas suelta. El bicarbonato también funciona mejor."><b>Ene a abr</b><span class="meses" aria-hidden="true"><i>E</i><i>F</i><i>M</i><i>A</i></span></button>
+      <button type="button" aria-pressed="false" data-inicio="4" data-meses="Mayo y junio" data-titulo="Retira a mano" data-texto="Todavía conviene retirarlo a mano, aunque parte de las semillas ya se fue. Deja el bicarbonato para la siguiente temporada seca."><b>May y jun</b><span class="meses" aria-hidden="true"><i>M</i><i>J</i></span></button>
+      <button type="button" aria-pressed="false" data-inicio="6" data-meses="Julio a septiembre" data-titulo="Solo mapea" data-texto="La lluvia diluye lo que apliques. Toma fotos y ubica los árboles más cargados."><b>Jul a sep</b><span class="meses" aria-hidden="true"><i>J</i><i>A</i><i>S</i></span></button>
+      <button type="button" aria-pressed="false" data-inicio="9" data-meses="Octubre a diciembre" data-titulo="Prepara la campaña" data-texto="Revisa cómo quedaron los árboles, consigue el material y organiza la brigada para enero."><b>Oct a dic</b><span class="meses" aria-hidden="true"><i>O</i><i>N</i><i>D</i></span></button>
     </div>
     <div class="epocas-detalle" aria-live="polite">
       <div><p id="epoca-titulo" class="epocas-titulo">La mejor ventana</p><p id="epoca-meses">Enero a abril</p></div>
-      <p id="epoca-texto" class="epocas-texto">Es temporada seca, las semillas todavía no se sueltan y el bicarbonato funciona mejor. Concentra aquí el retiro.</p>
+      <p id="epoca-texto" class="epocas-texto">Es temporada seca y las cápsulas se abren sobre todo entre febrero y abril: cuanto antes lo quites, menos semillas suelta. El bicarbonato también funciona mejor.</p>
     </div>
   </div>
 </section>
@@ -130,36 +133,36 @@
 <section id="quitar" class="seccion sol">
   <div class="ancho">
     <h2>Quítalo a mano, sin cortar la rama</h2>
+    <div class="peligro oscuro">
+      <p><b>No lo hagas tú</b> si hay que subirse al árbol, si hay cables o tránsito cerca, o si tiene ramas grandes secas o quebradizas.</p>
+      <a class="enlace" href="/control#ayuda">Dónde pedir ayuda</a>
+    </div>
     <p class="quitar-lead">Necesitas una varilla corrugada de 3/8″ y de 2 a 3 metros, con la punta doblada en gancho. Usa guantes, lentes y manga larga.</p>
     <ol class="retiro">
       <li><img src="/images/ilustraciones/paso-1.svg" alt="Gancho de varilla entre la rama y la bola de heno" width="400" height="290" loading="lazy"><h3>Engancha</h3><p>Mete la punta entre la bola y la rama.</p></li>
       <li><img src="/images/ilustraciones/paso-2.svg" alt="La bola se desprende de la rama al girar la varilla" width="400" height="290" loading="lazy"><h3>Gira y desprende</h3><p>Tuerce hasta que se suelte. La rama queda entera.</p></li>
-      <li><img src="/images/ilustraciones/paso-3.svg" alt="Bolsa de plástico cerrada con bolas de heno dentro" width="400" height="290" loading="lazy"><h3>Embolsa de inmediato</h3><p>Cierra bien la bolsa: ya desprendido sigue vivo hasta 6 meses.</p></li>
+      <li><img src="/images/ilustraciones/paso-3.svg" alt="Bolsa de plástico cerrada con bolas de heno dentro" width="400" height="290" loading="lazy"><h3>Embolsa de inmediato</h3><p>Desprendido sigue vivo hasta 6 meses. <a href="/control#material">Qué hacer con la bolsa</a></p></li>
     </ol>
-    <div class="peligro oscuro">
-      <p><b>No lo hagas solo</b> si el árbol es alto, si hay cables o tránsito cerca, o si las ramas están secas y quebradizas.</p>
-      <a class="enlace" href="#brigada">Pide apoyo a una brigada</a>
-    </div>
-    <p class="enlaces"><a class="enlace" href="/control">Poda, bicarbonato, otros métodos y seguridad</a><a class="enlace" href="/taller-01-heno-motita.pdf">Descargar la guía en PDF</a></p>
+    <p class="enlaces"><a class="enlace" href="/control">Poda, bicarbonato, otros métodos y seguridad</a><a class="enlace" href="/taller-01-heno-motita.pdf">Taller para brigadas (PDF, 5.6 MB)</a></p>
   </div>
 </section>
 
 <section class="seccion">
   <div class="ancho cols cols-amplias">
     <div>
-      <h2 class="mediano">Lo que está en juego en el valle</h2>
+      <h2 class="mediano">El heno motita en el valle</h2>
       <div class="cifras">
-        <p><b>1,200 ha</b>afectadas en la zona Tula-Tepeji (CONAFOR, 2018)</p>
+        <p><b>24 municipios</b>del valle con heno motita (<a href="/referencias#ref-tula-2021">Reséndiz-Vega y Sánchez-Trujillo, 2021</a>)</p>
         <p><b>36,637 ha</b>en 8 municipios forman la Zona de Restauración Ecológica (<a href="https://dof.gob.mx/nota_detalle.php?codigo=5739811&amp;fecha=26/09/2024">DOF, 2024</a>). <a href="/decreto">Leer el decreto</a></p>
-        <p><b class="buena">86&nbsp;%</b>menos infestación con manejo silvícola (INIFAP, 2016)</p>
+        <p><b class="buena">86&nbsp;%</b>menos reinfestación al combinar aclareo y poda, en un ensayo de tres años en Coahuila (<a href="/referencias#ref-coahuila-2016">Flores-Flores y colaboradores, 2016</a>)</p>
       </div>
     </div>
     <div class="dudas">
       <h2 class="mediano">Preguntas frecuentes</h2>
-      <details open><summary>¿Puede matar al árbol?</summary><p>En infestaciones severas, sí. La sequía agrava el daño.</p></details>
+      <details open><summary>¿Puede matar al árbol?</summary><p>En infestaciones severas, sí. La sequía agrava el daño. Cuando hay poco, no lo daña de forma notable.</p></details>
       <details><summary>¿Basta con rociar bicarbonato?</summary><p>No. Primero se retira a mano; el bicarbonato es un complemento y solo se aplica en temporada seca.</p></details>
       <details><summary>¿Se puede acabar con él?</summary><p>En todo el valle no es realista. La meta es mantenerlo por debajo del nivel que daña al árbol, con revisiones cada 4 a 6 meses.</p></details>
-      <details><summary>¿Lo puedo usar de adorno o de composta?</summary><p>De adorno no: así viaja a otros árboles. En la zona industrial Tula-Tepeji tampoco sirve de composta ni de forraje sin un análisis, porque acumula plomo y cadmio.</p></details>
+      <details><summary>¿Lo puedo usar de adorno o de composta?</summary><p>De adorno no: así viaja a otros árboles. En la zona industrial Tula-Tepeji tampoco sirve de composta ni de forraje sin un análisis, porque acumula plomo y otros metales.</p></details>
       <p class="dudas-mas"><a class="enlace" href="/preguntas">Ver todas las preguntas</a></p>
     </div>
   </div>
@@ -171,10 +174,10 @@
     <div class="guia">
       <a href="/que-es"><b>Qué es y cómo daña</b>Cómo es la planta, cómo se propaga y qué les hace a los árboles.</a>
       <a href="/control"><b>Cómo quitarlo</b>Varilla, poda, bicarbonato y manejo de predios, con calendario y medidas de seguridad.</a>
-      <a href="/prevencion"><b>Prevención y errores</b>Cinco acciones para que no regrese y ocho errores comunes.</a>
+      <a href="/prevencion"><b>Prevención y errores</b>Qué hacer para que no regrese y qué errores evitar.</a>
       <a href="/brigadas"><b>Guía para brigadas</b>Qué llevar, qué árbol va primero y cómo trabajar en campo.</a>
-      <a href="/decreto"><b>El decreto</b>Los artículos que obligan a controlar el heno motita y su mapa.</a>
-      <a href="/preguntas"><b>Preguntas frecuentes</b>Diez dudas comunes, con respuestas cortas.</a>
+      <a href="/decreto"><b>El decreto</b>Qué ordena, en qué municipios y su mapa.</a>
+      <a href="/preguntas"><b>Preguntas frecuentes</b>Dudas sobre el daño, el tratamiento, los reportes y la venta.</a>
       <a href="/referencias"><b>Referencias</b>Los estudios y documentos que consultamos.</a>
       <a href="/unete"><b>Únete a una brigada</b>Formas de ayudar y registro.</a>
     </div>
@@ -184,13 +187,13 @@
 <section id="brigada" class="seccion verde oscuro">
   <div class="ancho cols cols-brigada">
     <div>
-      <h2 class="mayor">Un árbol limpio se vuelve a llenar si el vecino no se limpia</h2>
-      <p>Sin control continuo, el heno regresa en menos de un año. Por eso se trabaja en brigada, por zonas completas.</p>
+      <h2 class="mayor">Si los árboles cercanos siguen infestados, el heno vuelve</h2>
+      <p>El viento lleva las semillas de un árbol a otro. Por eso se trabaja en brigada, por zonas completas.</p>
     </div>
     <div class="brigada-accion">
-      <p>Puedes ayudar en campo, en el monitoreo, en talleres o en la logística. No necesitas experiencia.</p>
+      <p>Puedes ayudar en campo, registrando árboles, en pláticas o con transporte y material. No necesitas experiencia.</p>
       <a class="boton grande" href="/unete">Unirme a una brigada</a>
-      <a class="enlace" href="/brigadas">Guía rápida y protocolo completo para brigadas</a>
+      <a class="enlace" href="/brigadas">Leer la guía de campo</a>
     </div>
   </div>
 </section>
@@ -204,7 +207,8 @@
 <a href="/que-es">Qué es y cómo daña</a>
 <a href="/control">Cómo quitarlo</a>
 <a href="/prevencion">Prevención y errores</a>
-<a href="/preguntas">Preguntas frecuentes</a></nav>
+<a href="/preguntas">Preguntas frecuentes</a>
+<a href="/control#ayuda">Dónde reportar un árbol</a></nav>
 <nav aria-label="Brigadas y mapa"><h2>Participa</h2>
 <a href="https://app.henomotita.mx">Clasificar mi planta</a>
 <a href="https://app.henomotita.mx/mapa">Mapa público</a>
@@ -213,7 +217,7 @@
 <nav aria-label="Documentos"><h2>Documentos</h2>
 <a href="/decreto">El decreto</a>
 <a href="/referencias">Referencias</a>
-<a href="/taller-01-heno-motita.pdf">Taller en PDF</a></nav></div>
+<a href="/taller-01-heno-motita.pdf">Taller para brigadas (PDF, 5.6 MB)</a></nav></div>
 <p class="pie-legal">Última actualización: diciembre de 2026.</p>
 </div></footer>
 <script src="/js/sitio.js"></script>

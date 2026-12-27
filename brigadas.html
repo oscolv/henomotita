@@ -30,17 +30,18 @@
 <header class="barra">
   <div class="barra-fila">
     <a href="/" class="marca"><img src="/images/ilustraciones/logo.svg" width="38" height="38" alt=""><span>Heno Motita<small>Valle del Mezquital</small></span></a>
+    <button id="menu-boton" class="menu-boton" type="button" aria-expanded="false" aria-controls="menu">Menú</button>
     <nav id="menu" class="nav" aria-label="Principal">
       <a href="/que-es">Qué es</a>
       <a href="/control">Cómo quitarlo</a>
-      <a href="/prevencion" class="solo-menu">Prevención</a>
+      <a href="/prevencion">Prevención</a>
       <a href="/brigadas" aria-current="page">Brigadas</a>
       <a href="/decreto">Decreto</a>
-      <a href="/preguntas" class="solo-menu">Preguntas</a>
+      <a href="/preguntas">Preguntas</a>
       <a href="/referencias">Referencias</a>
-      <a href="/unete" class="solo-menu">Únete</a>
+      <a href="/unete">Únete</a>
+      <a href="https://app.henomotita.mx/mapa" class="solo-menu">Mapa público</a>
     </nav>
-    <button id="menu-boton" class="menu-boton" type="button" aria-expanded="false" aria-controls="menu">Menú</button>
     <a class="cta" href="https://app.henomotita.mx">Clasificar</a>
   </div>
 </header>
@@ -53,31 +54,32 @@
 <section id="guia-brigadas" class="seccion blanco p-guia-brigadas"><div class="ancho">
 <div class="encabezado">
 <h2>Antes de salir</h2>
-<p class="lead">La mejor época es de enero a abril. Revisa que la brigada lleve lo mínimo para trabajar segura.</p>
+<p class="lead">La mejor época es de enero a abril, y mejor al principio. Revisa que la brigada lleve lo mínimo para trabajar segura.</p>
 </div>
 <div class="rejilla-2">
 <div>
 <h3>Qué llevar</h3>
-<ul class="lista-revision">
-<li>Guantes de trabajo</li>
-<li>Lentes o protección ocular</li>
-<li>Cubrebocas, si habrá polvo o aspersión</li>
-<li>Varilla con gancho u otra herramienta de retiro</li>
-<li>Bolsas resistentes</li>
-<li>Formato de registro por árbol</li>
-<li>Agua y sombrero o gorra</li>
+<ul id="equipo" class="lista-revision">
+<li><label><input type="checkbox"> Guantes de trabajo</label></li>
+<li><label><input type="checkbox"> Lentes de protección</label></li>
+<li><label><input type="checkbox"> Cubrebocas, si habrá polvo o aspersión</label></li>
+<li><label><input type="checkbox"> Varilla con gancho, de 2 a 3 metros</label></li>
+<li><label><input type="checkbox"> Bolsas resistentes y con qué cerrarlas</label></li>
+<li><label><input type="checkbox"> Celular o libreta para registrar cada árbol</label></li>
+<li><label><input type="checkbox"> Agua, sombrero o gorra y botiquín</label></li>
 </ul>
+<p id="equipo-estado" class="lista-estado" role="status"></p>
 </div>
 <div>
 <h3>Cómo reconocerlo</h3>
 <p>Se ve como bolas o mechones gris verdosos pegados a ramas o cables. Revisa primero las ramas delgadas y las partes bajas.</p>
-<p>¿Dudas? <a href="https://app.henomotita.mx">Clasifica una foto en la app</a>.</p>
+<p>¿Dudas? <a href="https://app.henomotita.mx">Clasifica una foto en la app</a>. También sirve para registrar cada árbol en el mapa.</p>
 <h3>Reglas para todos</h3>
 <ul class="lista">
 <li>No dejes heno tirado ni lo muevas sin bolsa.</li>
 <li>No arranques ramas sanas.</li>
 <li>No apliques productos sin orientación.</li>
-<li>No subas a árboles altos ni trabajes junto a cables sin apoyo.</li>
+<li>Nadie trabaja sin otra persona cerca.</li>
 </ul>
 </div>
 </div>
@@ -86,36 +88,33 @@
 <section id="nivel-infestacion" class="seccion musgo p-nivel-infestacion"><div class="ancho">
 <div class="encabezado">
 <h2>Decide qué árbol va primero</h2>
-<p class="lead">Los más infestados sueltan semillas hacia los demás. Si tienen ramas cubiertas a más de la mitad, atenderlos primero protege toda la zona <cite>(Flores-Palacios y colaboradores, 2014; Valverde y Bernal, 2010)</cite>.</p>
+<p class="lead">Primero revisa si es seguro. Después, cuántas de sus ramas tienen heno.</p>
 </div>
-<ul class="rejilla-4 niveles-lista">
+<div class="peligro oscuro">
+<p><b>No intervengas</b> si hay que subirse al árbol, si hay cables o tránsito cerca, o si tiene ramas grandes secas o quebradizas. Con una sola condición basta, aunque tenga poco heno.</p>
+<a class="enlace" href="/control#ayuda">Dónde pedir ayuda</a>
+</div>
+<ul class="rejilla niveles-lista">
 <li class="tarjeta">
 <div class="arbol"><img alt="" src="/images/ilustraciones/arbol.svg" width="1000" height="740" loading="lazy"><img alt="" src="/images/ilustraciones/hoja-a.svg" width="1000" height="740" loading="lazy"><img alt="" src="/images/ilustraciones/hoja-b.svg" width="1000" height="740" loading="lazy"><img alt="" src="/images/ilustraciones/hoja-c.svg" width="1000" height="740" loading="lazy"><img alt="" src="/images/ilustraciones/motas-1.svg" width="1000" height="740" loading="lazy"></div>
-<p class="etiqueta">Nivel bajo</p>
+<p class="etiqueta">Leve: 1 a 25&nbsp;% de las ramas</p>
 <h3>Pocas bolas sueltas</h3>
 <p>Tienes que acercarte para verlas. El árbol conserva su follaje y no hay ramas secas importantes.</p>
 <p><strong>Qué hacer:</strong> Regístralo y revísalo en la siguiente jornada. No es urgente.</p>
 </li>
 <li class="tarjeta">
 <div class="arbol"><img alt="" src="/images/ilustraciones/arbol.svg" width="1000" height="740" loading="lazy"><img alt="" src="/images/ilustraciones/hoja-a.svg" width="1000" height="740" loading="lazy"><img alt="" src="/images/ilustraciones/hoja-b.svg" width="1000" height="740" loading="lazy"><img alt="" src="/images/ilustraciones/hoja-c.svg" width="1000" height="740" loading="lazy"><img alt="" src="/images/ilustraciones/motas-1.svg" width="1000" height="740" loading="lazy"><img alt="" src="/images/ilustraciones/motas-2.svg" width="1000" height="740" loading="lazy"></div>
-<p class="etiqueta">Nivel medio</p>
+<p class="etiqueta">Moderada: 26 a 50&nbsp;%</p>
 <h3>Varias ramas con heno</h3>
 <p>Se nota a simple vista, sobre todo en las partes bajas y las ramas delgadas. El follaje sigue sano.</p>
 <p><strong>Qué hacer:</strong> Programa el retiro a mano para la próxima jornada y empieza por las partes bajas.</p>
 </li>
 <li class="tarjeta">
 <div class="arbol"><img alt="" src="/images/ilustraciones/arbol.svg" width="1000" height="740" loading="lazy"><img alt="" src="/images/ilustraciones/hoja-a.svg" width="1000" height="740" loading="lazy"><img alt="" src="/images/ilustraciones/hoja-b.svg" width="1000" height="740" loading="lazy"><img alt="" src="/images/ilustraciones/motas-1.svg" width="1000" height="740" loading="lazy"><img alt="" src="/images/ilustraciones/motas-2.svg" width="1000" height="740" loading="lazy"><img alt="" src="/images/ilustraciones/motas-3.svg" width="1000" height="740" loading="lazy"></div>
-<p class="etiqueta">Nivel alto</p>
-<h3>Muchas ramas cubiertas</h3>
+<p class="etiqueta">Severa o muy severa: más de 50&nbsp;%</p>
+<h3>La mayoría de las ramas con heno</h3>
 <p>El heno domina buena parte de la copa. Puede haber ramas con poco follaje. En temporada seca, el daño puede ser más severo.</p>
-<p><strong>Qué hacer:</strong> Este árbol va primero. Retira con gente capacitada y valora aplicar bicarbonato después.</p>
-</li>
-<li class="tarjeta">
-<div class="arbol"><img alt="" src="/images/ilustraciones/arbol.svg" width="1000" height="740" loading="lazy"><img alt="" src="/images/ilustraciones/hoja-a.svg" width="1000" height="740" loading="lazy"><img alt="" src="/images/ilustraciones/motas-1.svg" width="1000" height="740" loading="lazy"><img alt="" src="/images/ilustraciones/motas-2.svg" width="1000" height="740" loading="lazy"><img alt="" src="/images/ilustraciones/motas-3.svg" width="1000" height="740" loading="lazy"><img alt="" src="/images/ilustraciones/motas-4.svg" width="1000" height="740" loading="lazy"></div>
-<p class="etiqueta">Pide apoyo</p>
-<h3>Ramas secas, altura, cables o vía pública</h3>
-<p>El árbol está muy debilitado, o hay riesgo de caída, descarga eléctrica o accidente. Con una sola de estas condiciones basta.</p>
-<p><strong>Qué hacer:</strong> No intervengas. Avisa al responsable de la brigada o a la autoridad municipal.</p>
+<p><strong>Qué hacer:</strong> Este árbol va primero. Si es seguro, retira a mano con gente capacitada.</p>
 </li>
 </ul>
 </div></section>
@@ -131,21 +130,21 @@
 <li>Usa varilla corrugada de <strong>3/8″, de 2 a 3 metros</strong>, con la punta doblada a unos 90°.</li>
 <li>Mete la punta entre la <strong>bola y la rama</strong>.</li>
 <li>Gira para desprenderla <strong>sin cortar la rama</strong>.</li>
-<li><strong>Embolsa de inmediato</strong>: sigue viva hasta 6 meses.</li>
-<li>Cierra la bolsa y llévala ese mismo día al sitio de quema.</li>
+<li><strong>Embolsa de inmediato</strong>: el heno sigue vivo hasta 6 meses.</li>
+<li>Cierra la bolsa y llévala a su <a href="/control#material">destino según la zona</a>.</li>
 </ol>
-<p>Cuesta menos que podar y no deja heridas que sellar. Un retiro completo protege de 5 a 7 años (INIFAP).</p>
+<p>Cuesta menos que podar y no deja heridas que sellar. El heno puede volver, así que registra el árbol y revísalo en 4 a 6 meses.</p>
 </div>
 <div>
-<h3>2. Aplica bicarbonato, si hace falta</h3>
-<p><span class="cifra">1 kg en 15 L</span>de agua por mochila aspersora, unos 66 g/L (INIFAP)</p>
+<h3>2. Bicarbonato, solo para los restos</h3>
+<p>Úsalo en lo que no alcanzaste con la varilla. Puede quemar hojas: <a href="/control#tab-quimico">lee antes las precauciones</a> y prueba en una rama.</p>
 <ol class="pasos">
-<li>Disuélvelo por completo antes de cargar la mochila.</li>
+<li>Disuelve <strong>1 kg en 15 litros</strong> de agua antes de cargar la mochila.</li>
 <li><strong>Agita todo el tiempo</strong> para no tapar la boquilla.</li>
-<li>Rocía hasta <strong>empapar</strong> la bola.</li>
-<li>Hazlo solo en <strong>temporada seca</strong>.</li>
+<li>Empapa los restos de heno, no el follaje.</li>
+<li>Hazlo solo en <strong>temporada seca</strong> y sin viento.</li>
 </ol>
-<p>Sin el retiro previo, la planta empieza a recuperarse una semana después de nueve semanas de tratamiento <cite>(UTTT, 2024)</cite>.</p>
+
 </div>
 </div>
 </div></section>
@@ -157,25 +156,26 @@
 <div class="rejilla-2">
 <div>
 <h3>Con lo que retiraste</h3>
-<p>Quémalo de forma controlada, como recomienda CONAFOR. Fuera de la zona industrial, la ceniza sirve de fertilizante. No lo vendas como adorno.</p>
-<p>En Tula-Tepeji trátalo como residuo que puede tener plomo y cadmio <cite>(Reséndiz-Vega y Sánchez-Trujillo, 2021)</cite>.</p>
+<p><strong>Cerca de la zona industrial Tula-Tepeji:</strong> no lo quemes ni lo uses como abono. Mantén las bolsas cerradas y pregunta a Ecología del municipio dónde entregarlas.</p>
+<p><strong>En otras zonas:</strong> acuerda el destino con el municipio o CONAFOR antes de la jornada. Nunca quemes las bolsas.</p>
+<p><a href="/control#material">Ver los detalles</a></p>
 </div>
 <div>
 <h3>Con los árboles</h3>
 <ul class="lista">
 <li><strong>Cada 4 a 6 meses:</strong> revisión y mantenimiento.</li>
-<li><strong>A los 12 meses:</strong> primera inspección formal de reinfestación.</li>
-<li><strong>Dónde mirar:</strong> la parte baja de las ramas, donde regresa primero <cite>(Flores-Flores, 2016)</cite>.</li>
-<li><strong>Con quién coordinarse:</strong> los vecinos. Si ellos no limpian, vuelve en menos de un año.</li>
+<li><strong>A los 12 meses:</strong> compara cada árbol con su registro inicial.</li>
+<li><strong>Dónde mirar:</strong> la parte baja de las ramas, donde regresa primero.</li>
+<li><strong>Con quién coordinarse:</strong> los vecinos. Si sus árboles siguen infestados, el heno vuelve.</li>
 </ul>
 </div>
 </div>
 <p><a class="enlace" href="/control#tab-estacional">Ver el calendario de todo el año</a></p>
 </div></section>
 
-<section class="seccion musgo pdf"><div class="ancho"><div><h2>Taller 1: capacitación para brigadistas</h2><p>Para imprimir o proyectar. Dura 30 minutos y tiene cinco módulos, más el decreto.</p></div><a class="boton" href="/taller-01-heno-motita.pdf">Descargar PDF (5.6 MB)</a></div></section>
+<section class="seccion musgo pdf"><div class="ancho"><div><h2>Taller para brigadas</h2><p>Para imprimir o proyectar. Dura 30 minutos y tiene cinco módulos, más el decreto.</p><p><strong>Ojo:</strong> el PDF es anterior a esta guía e indica quemar todo el material. Para eso, sigue <a href="/control#material">las indicaciones de esta página</a>.</p></div><a class="boton" href="/taller-01-heno-motita.pdf">Descargar PDF (5.6 MB)</a></div></section>
 
-<section class="seccion sigue sol"><a class="ancho" href="/decreto"><span>Sigue con</span><b>El decreto</b><span>Los artículos que obligan a controlar el heno motita y su mapa.</span></a></section>
+<section class="seccion sigue sol"><a class="ancho" href="/decreto"><span>Sigue con</span><b>El decreto</b><span>Qué ordena, en qué municipios y su mapa.</span></a></section>
 </main>
 
 <footer class="oscuro pie-sitio"><div class="ancho">
@@ -186,7 +186,8 @@
 <a href="/que-es">Qué es y cómo daña</a>
 <a href="/control">Cómo quitarlo</a>
 <a href="/prevencion">Prevención y errores</a>
-<a href="/preguntas">Preguntas frecuentes</a></nav>
+<a href="/preguntas">Preguntas frecuentes</a>
+<a href="/control#ayuda">Dónde reportar un árbol</a></nav>
 <nav aria-label="Brigadas y mapa"><h2>Participa</h2>
 <a href="https://app.henomotita.mx">Clasificar mi planta</a>
 <a href="https://app.henomotita.mx/mapa">Mapa público</a>
@@ -195,7 +196,7 @@
 <nav aria-label="Documentos"><h2>Documentos</h2>
 <a href="/decreto">El decreto</a>
 <a href="/referencias">Referencias</a>
-<a href="/taller-01-heno-motita.pdf">Taller en PDF</a></nav></div>
+<a href="/taller-01-heno-motita.pdf">Taller para brigadas (PDF, 5.6 MB)</a></nav></div>
 <p class="pie-legal">Última actualización: diciembre de 2026.</p>
 </div></footer>
 <script src="/js/sitio.js"></script>

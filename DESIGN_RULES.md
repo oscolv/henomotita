@@ -46,7 +46,9 @@ Antes de crear uno nuevo, usar los de `css/sitio.css`: `.tarjeta`, `.nota` (con 
 - Hablar de tú, con frases cortas y palabras de uso común. Si hace falta un término técnico, explicarlo ahí mismo.
 - Títulos con mayúscula solo al inicio.
 - Cada dato se explica a fondo en una sola página; las demás enlazan a ella.
-- Las cifras llevan su fuente. No poner entre comillas una frase que no sea cita textual.
+- Las cifras llevan su fuente, con enlace a su ficha en `/referencias`. Si no se puede comprobar en el original, no se publica. No poner entre comillas una frase que no sea cita textual.
+- Seguridad y destino del material se explican solo en `/control` (`#ayuda` y `#material`). Las demás páginas enlazan ahí y no dan reglas distintas.
+- La cobertura se mide en una rama; el nivel (0, 1 a 25, 26 a 50, 51 a 75 y más de 75 %) es la proporción de ramas con heno en el árbol.
 - Evitar guiones largos, símbolos en lugar de palabras (≥, ×, →) y frases de adorno.
 
 ## 6. Accesibilidad

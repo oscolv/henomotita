@@ -30,60 +30,45 @@
 <header class="barra">
   <div class="barra-fila">
     <a href="/" class="marca"><img src="/images/ilustraciones/logo.svg" width="38" height="38" alt=""><span>Heno Motita<small>Valle del Mezquital</small></span></a>
+    <button id="menu-boton" class="menu-boton" type="button" aria-expanded="false" aria-controls="menu">Menú</button>
     <nav id="menu" class="nav" aria-label="Principal">
       <a href="/que-es">Qué es</a>
       <a href="/control">Cómo quitarlo</a>
-      <a href="/prevencion" class="solo-menu">Prevención</a>
+      <a href="/prevencion">Prevención</a>
       <a href="/brigadas">Brigadas</a>
       <a href="/decreto">Decreto</a>
-      <a href="/preguntas" class="solo-menu">Preguntas</a>
+      <a href="/preguntas">Preguntas</a>
       <a href="/referencias">Referencias</a>
-      <a href="/unete" class="solo-menu" aria-current="page">Únete</a>
+      <a href="/unete" aria-current="page">Únete</a>
+      <a href="https://app.henomotita.mx/mapa" class="solo-menu">Mapa público</a>
     </nav>
-    <button id="menu-boton" class="menu-boton" type="button" aria-expanded="false" aria-controls="menu">Menú</button>
     <a class="cta" href="https://app.henomotita.mx">Clasificar</a>
   </div>
 </header>
 
 <main id="contenido">
-<section class="cabeza verde oscuro"><div class="ancho"><div><nav class="ruta" aria-label="Ruta"><a href="/">Inicio</a><span aria-hidden="true">/</span><span aria-current="page">Únete a una brigada</span></nav><h1>Únete a una brigada</h1><p class="lead">No necesitas experiencia. Hay trabajo en campo, monitoreo, talleres y logística.</p></div></div></section>
+<section class="cabeza verde oscuro"><div class="ancho"><div><nav class="ruta" aria-label="Ruta"><a href="/">Inicio</a><span aria-hidden="true">/</span><span aria-current="page">Únete a una brigada</span></nav><h1>Únete a una brigada</h1><p class="lead">No necesitas experiencia. Puedes ayudar en campo, registrando árboles, en pláticas o con transporte.</p></div></div></section>
 
 <section id="unete" class="seccion blanco p-unete"><div class="ancho">
 <div>
 <div class="encabezado">
 <h2>En qué puedes ayudar</h2>
-<p>Elige una o varias. Te avisamos de capacitaciones, materiales y fechas en tu municipio.</p>
+<p class="lead">Estas son las formas de participar. En el registro eliges las que te interesen.</p>
+<p><a class="boton" href="#registro">Ir al registro</a></p>
 </div>
 <div class="rejilla">
-<div class="tarjeta">
-<h3>Brigada mecánica</h3>
-<p>Retirar heno con varilla y podar. No hace falta experiencia.</p>
+<div class="tarjeta"><h3>Retiro en campo</h3><p>Quitar heno con varilla, desde el suelo y acompañado. No hace falta experiencia.</p></div>
+<div class="tarjeta"><h3>Poda y bicarbonato</h3><p>Para quien ya tiene experiencia o toma antes una capacitación.</p></div>
+<div class="tarjeta"><h3>Monitoreo</h3><p>Revisar árboles y registrarlos en el mapa. No requiere esfuerzo físico.</p></div>
+<div class="tarjeta"><h3>Pláticas y difusión</h3><p>Compartir la guía y dar pláticas en colonias, escuelas y ejidos.</p></div>
+<div class="tarjeta"><h3>Transporte y material</h3><p>Prestar vehículo o herramienta, o conseguir bolsas y equipo.</p></div>
 </div>
-<div class="tarjeta">
-<h3>Aplicación de bicarbonato</h3>
-<p>Requiere una capacitación básica para usar la aspersora.</p>
-</div>
-<div class="tarjeta">
-<h3>Campaña estacional</h3>
-<p>Jornadas de enero a abril, cuando más rinde el trabajo.</p>
-</div>
-<div class="tarjeta">
-<h3>Restauración silvícola</h3>
-<p>Aclareo y poda en predios completos. Protege de 5 a 7 años.</p>
-</div>
-<div class="tarjeta">
-<h3>Monitoreo ciudadano</h3>
-<p>Revisar árboles y registrarlos en el mapa. Buena opción para jóvenes y personas mayores.</p>
-</div>
-<div class="tarjeta">
-<h3>Difusión comunitaria</h3>
-<p>Dar pláticas en colonias y ejidos, y compartir esta guía.</p>
-</div>
-</div>
-<div>
-<h3>Regístrate</h3>
+<div class="nota"><strong>¿Tienes un árbol peligroso o muy infestado?</strong> Este registro es para voluntarios. <a href="/control#ayuda">Mira dónde pedir ayuda</a>.</div>
+<div id="registro">
+<h2>Regístrate</h2>
 <div id="form-wrap">
-<form id="brigade-form" novalidate>
+<form id="brigade-form" action="https://formsubmit.co/oon@azc.uam.mx" method="post">
+<input type="hidden" name="_subject" value="Nueva inscripción a brigada">
 <p class="nota-pie">Los campos con * son obligatorios.</p>
 <div class="campos">
 <div>
@@ -112,6 +97,10 @@
 </optgroup>
 </select>
 </div>
+<div id="campo-otro">
+<label for="otro">¿Cuál municipio?</label>
+<input id="otro" name="otro municipio" type="text">
+</div>
 <div>
 <label for="email">Correo electrónico *</label>
 <input id="email" name="email" autocomplete="email" inputmode="email" placeholder="nombre@correo.com" required type="email">
@@ -129,11 +118,12 @@
 </select>
 </div>
 <fieldset class="campo-ancho">
-<legend>Tipo de participación (puedes elegir varios)</legend>
-<label class="casilla"><input name="tipo" type="checkbox" value="campo"> Brigadas de campo (extracción directa)</label>
-<label class="casilla"><input name="tipo" type="checkbox" value="monitoreo"> Monitoreo y registro de infestaciones</label>
-<label class="casilla"><input name="tipo" type="checkbox" value="capacitacion"> Capacitación comunitaria</label>
-<label class="casilla"><input name="tipo" type="checkbox" value="logistica"> Apoyo logístico (transporte, materiales)</label>
+<legend>¿En qué te gustaría ayudar? Puedes elegir varias</legend>
+<label class="casilla"><input name="tipo" type="checkbox" value="retiro en campo"> Retiro en campo</label>
+<label class="casilla"><input name="tipo" type="checkbox" value="poda y bicarbonato"> Poda y bicarbonato</label>
+<label class="casilla"><input name="tipo" type="checkbox" value="monitoreo"> Monitoreo</label>
+<label class="casilla"><input name="tipo" type="checkbox" value="pláticas y difusión"> Pláticas y difusión</label>
+<label class="casilla"><input name="tipo" type="checkbox" value="transporte y material"> Transporte y material</label>
 </fieldset>
 <div class="campo-ancho">
 <label for="mensaje">Mensaje u observaciones</label>
@@ -142,11 +132,11 @@
 </div>
 <p id="form-error" class="form-error" role="alert"></p>
 <button type="submit">Registrarme en la brigada</button>
-<p class="nota-pie">Usaremos tus datos solo para coordinar la brigada y no los compartiremos con terceros. Para borrarlos, escribe a oon@azc.uam.mx.</p>
+<p class="nota-pie">Tus datos llegan por correo al equipo de henomotita.mx y solo se usan para coordinar la brigada. El envío pasa por <a href="https://formsubmit.co">FormSubmit</a>, un servicio externo de formularios. Para borrarlos, escribe a <a href="mailto:oon@azc.uam.mx">oon@azc.uam.mx</a>.</p>
 </form>
-<div id="form-success" class="nota" role="status" tabindex="-1" hidden><h3>¡Registro recibido!</h3>
-<p>Gracias por unirte. Te escribiremos con información de la próxima campaña en <strong id="success-muni"></strong>.</p>
-<p>Mientras tanto, comparte esta página con tu comunidad.</p></div></div></div></div></div></section>
+<div id="form-success" class="nota" role="status" tabindex="-1" hidden><h3>Enviamos tu registro</h3>
+<p>El equipo te escribirá a <strong id="success-correo"></strong> cuando haya actividades en <strong id="success-muni"></strong>. Si el correo está mal o quieres cambiar algo, escribe a <a href="mailto:oon@azc.uam.mx">oon@azc.uam.mx</a>.</p>
+<p><a href="/brigadas">Leer la guía de campo mientras tanto</a></p></div></div></div></div></div></section>
 </main>
 
 <footer class="oscuro pie-sitio"><div class="ancho">
@@ -157,7 +147,8 @@
 <a href="/que-es">Qué es y cómo daña</a>
 <a href="/control">Cómo quitarlo</a>
 <a href="/prevencion">Prevención y errores</a>
-<a href="/preguntas">Preguntas frecuentes</a></nav>
+<a href="/preguntas">Preguntas frecuentes</a>
+<a href="/control#ayuda">Dónde reportar un árbol</a></nav>
 <nav aria-label="Brigadas y mapa"><h2>Participa</h2>
 <a href="https://app.henomotita.mx">Clasificar mi planta</a>
 <a href="https://app.henomotita.mx/mapa">Mapa público</a>
@@ -166,7 +157,7 @@
 <nav aria-label="Documentos"><h2>Documentos</h2>
 <a href="/decreto">El decreto</a>
 <a href="/referencias">Referencias</a>
-<a href="/taller-01-heno-motita.pdf">Taller en PDF</a></nav></div>
+<a href="/taller-01-heno-motita.pdf">Taller para brigadas (PDF, 5.6 MB)</a></nav></div>
 <p class="pie-legal">Última actualización: diciembre de 2026.</p>
 </div></footer>
 <script src="/js/sitio.js"></script>
