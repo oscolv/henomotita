@@ -46,6 +46,9 @@
   menuBtn.closest('.barra').addEventListener('focusin', function () {
     document.body.classList.remove('bajando');
   });
+  menuBtn.closest('.barra').addEventListener('focusout', function (ev) {
+    if (ev.relatedTarget && !ev.relatedTarget.closest('.barra')) mostrarMenu(false);
+  });
 
   // ─── Volver arriba ───
   var arriba = document.createElement('a');
@@ -68,6 +71,22 @@
   var indice = document.querySelector('.indice .ancho');
   if (indice) {
     var enlaces = Array.prototype.slice.call(indice.querySelectorAll('a'));
+    var caja = indice.parentNode;
+    var boton = document.createElement('button');
+    boton.type = 'button';
+    boton.className = 'indice-boton';
+    boton.setAttribute('aria-expanded', 'false');
+    indice.id = 'indice-lista';
+    boton.setAttribute('aria-controls', 'indice-lista');
+    boton.innerHTML = '<span><span class="indice-actual"></span></span><svg width="16" height="10" viewBox="0 0 16 10" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M1 1l7 7 7-7"/></svg>';
+    caja.insertBefore(boton, indice);
+    caja.classList.add('con-boton');
+    var seccion = boton.querySelector('.indice-actual');
+    var subir = document.createElement('a');
+    subir.className = 'solo-celular';
+    subir.href = '#contenido';
+    subir.textContent = 'Volver arriba';
+    indice.appendChild(subir);
     var marcar = function () {
       var actual = null;
       enlaces.forEach(function (a) {
@@ -77,28 +96,29 @@
         if (a !== actual) a.removeAttribute('aria-current');
         else if (!a.hasAttribute('aria-current')) {
           a.setAttribute('aria-current', 'true');
-          indice.scrollTo({ left: a.offsetLeft - indice.offsetLeft - 24 });
         }
       });
+      seccion.textContent = actual ? 'Sección: ' + actual.textContent : 'Secciones de esta página';
     };
     window.addEventListener('scroll', marcar, { passive: true });
     marcar();
 
-    var mas = document.createElement('button');
-    mas.type = 'button';
-    mas.className = 'indice-mas';
-    mas.innerHTML = 'Más <svg width="10" height="16" viewBox="0 0 10 16" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M1 1l7 7-7 7"/></svg>';
-    mas.setAttribute('aria-label', 'Más secciones');
-    indice.parentNode.appendChild(mas);
-    var hayMas = function () {
-      mas.hidden = indice.scrollLeft + indice.clientWidth > indice.scrollWidth - 8;
-      indice.style.paddingRight = indice.scrollWidth > indice.clientWidth ? '90px' : '';
+    var mostrarIndice = function (abierto) {
+      caja.classList.toggle('abierto', abierto);
+      boton.setAttribute('aria-expanded', String(abierto));
     };
-    mas.addEventListener('click', function () { indice.scrollBy({ left: indice.clientWidth * 0.6 }); });
-    indice.addEventListener('scroll', hayMas, { passive: true });
-    window.addEventListener('resize', hayMas);
-    hayMas();
-    if (document.fonts) document.fonts.ready.then(hayMas);
+    boton.addEventListener('click', function () { mostrarIndice(!caja.classList.contains('abierto')); });
+    indice.addEventListener('click', function (ev) { if (ev.target.closest('a')) mostrarIndice(false); });
+    caja.addEventListener('focusout', function (ev) {
+      if (ev.relatedTarget && !caja.contains(ev.relatedTarget)) mostrarIndice(false);
+    });
+    document.addEventListener('click', function (ev) { if (!caja.contains(ev.target)) mostrarIndice(false); });
+    document.addEventListener('keydown', function (ev) {
+      if (ev.key === 'Escape' && caja.classList.contains('abierto')) {
+        mostrarIndice(false);
+        boton.focus();
+      }
+    });
   }
 
   // Marca como oprimido solo uno de los botones del grupo
@@ -219,6 +239,10 @@
         c.removeAttribute('aria-describedby');
       }
     };
+
+    form.addEventListener('input', function (ev) {
+      if (ev.target.hasAttribute('aria-invalid')) marcarError(ev.target.id, '');
+    });
 
     form.addEventListener('submit', function (ev) {
       ev.preventDefault();

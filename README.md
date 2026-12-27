@@ -11,7 +11,7 @@ css/sitio.css                 Estilos de todas las páginas
 js/sitio.js                   Menú, índice, niveles, calendario, filtro, formulario y enlaces antiguos
 images/                       Fotografías
 images/ilustraciones/         Logotipo e ilustraciones SVG
-gen_taller.py                 Generador de PDF para talleres de capacitación (ReportLab)
+taller/                       Fuente del taller en PDF (HTML) y su generador; no se publica
 taller-01-heno-motita.pdf     Taller 1: Primera campaña de control (30 min, 5 módulos + ZRE)
 404.html                      Página para direcciones que no existen
 robots.txt, sitemap.xml       Para buscadores
@@ -66,21 +66,14 @@ La primera vez que alguien envía el formulario, FormSubmit envía un correo de 
 
 ## Talleres de capacitación
 
-El archivo `gen_taller.py` genera PDFs de talleres usando [ReportLab](https://www.reportlab.com/). Requiere Python 3 y el paquete `reportlab`:
+La fuente del taller es `taller/taller-01.html`, con los estilos del sitio. Para generar `taller-01-heno-motita.pdf` (8 páginas) se necesita Node:
 
 ```bash
-pip install reportlab
-python3 gen_taller.py
+npm install --no-save playwright && npx playwright install chromium
+node taller/generar.js
 ```
 
-Genera `taller-01-heno-motita.pdf` con 6 páginas:
-- Portada con tabla de módulos
-- Módulo 1: El problema (qué es y cuándo es dañino)
-- Módulo 2: Evaluar la infestación
-- Módulo 3: Métodos de control (mecánico, bicarbonato, poda)
-- Módulo 4: Errores comunes
-- Módulo 5: Plan de acción / organizar la brigada
-- Módulo ZRE: Decreto federal y alcance de la Zona de Restauración Ecológica
+El generador se detiene si el texto no cabe en una página. Al cambiar una indicación en `/control` o `/brigadas`, cambiarla también en el taller.
 
 ## Marco normativo
 
