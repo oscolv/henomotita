@@ -386,6 +386,15 @@ a:focus-visible, button:focus-visible, summary:focus-visible, input:focus-visibl
 @media (prefers-reduced-motion: reduce) {
   .hero-arbol img { transition: none; }
 }
+@media (max-width: 1140px) {
+  .indice-boton { display: flex; align-items: center; justify-content: space-between; gap: 16px; width: 100%; min-height: 50px; padding: 0; border: 0; background: none; color: inherit; font: 600 17px var(--texto); text-align: left; cursor: pointer; }
+  .indice-boton svg { flex: none; }
+  .indice-boton[aria-expanded="true"] svg { transform: rotate(180deg); }
+  .con-boton .ancho { display: none; }
+  .con-boton.abierto .ancho { position: absolute; left: 0; right: 0; top: 100%; display: block; max-height: calc(100vh - 124px); max-height: calc(100dvh - 124px); overflow-y: auto; padding: 0 clamp(16px, 4vw, 48px) 10px; border-bottom: 3px solid var(--tinta); background: #fff; }
+  .con-boton a, .con-boton .solo-celular { display: block; padding: 12px 0 12px 12px; border-top: 1px solid var(--musgo); border-bottom: 0; }
+  .con-boton a[aria-current] { box-shadow: inset 4px 0 var(--tezontle); }
+}
 @media (max-width: 900px) {
   .con-figura, .con-lateral, .con-mapa { grid-template-columns: minmax(0, 1fr); }
   .con-figura figure { max-width: 280px; }
@@ -397,13 +406,6 @@ a:focus-visible, button:focus-visible, summary:focus-visible, input:focus-visibl
   .barra { transition: transform 0.2s ease; }
   .bajando .barra { transform: translateY(-100%); }
   .arriba { display: none; }
-  .indice-boton { display: flex; align-items: center; justify-content: space-between; gap: 16px; width: 100%; min-height: 50px; padding: 0; border: 0; background: none; color: inherit; font: 600 17px var(--texto); text-align: left; cursor: pointer; }
-  .indice-boton svg { flex: none; }
-  .indice-boton[aria-expanded="true"] svg { transform: rotate(180deg); }
-  .con-boton .ancho { display: none; }
-  .con-boton.abierto .ancho { display: block; max-height: calc(100vh - 140px); max-height: calc(100dvh - 140px); overflow-y: auto; padding-bottom: 10px; }
-  .con-boton a, .con-boton .solo-celular { display: block; padding: 12px 0 12px 12px; border-top: 1px solid var(--musgo); border-bottom: 0; }
-  .con-boton a[aria-current] { box-shadow: inset 4px 0 var(--tezontle); }
   .bajando .indice { top: 0; }
 }
 @media (max-width: 640px) {

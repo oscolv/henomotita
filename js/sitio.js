@@ -63,7 +63,7 @@
     var y = window.scrollY;
     arriba.hidden = y < window.innerHeight * 2 || y + window.innerHeight > document.body.scrollHeight - 500;
     if (Math.abs(y - ultimo) < 8) return;
-    document.body.classList.toggle('bajando', y > ultimo && y > 120 && !menu.classList.contains('abierto'));
+    document.body.classList.toggle('bajando', y > ultimo && y > 120 && !document.querySelector('.nav.abierto, .indice.abierto'));
     ultimo = y;
   }, { passive: true });
 
@@ -106,6 +106,10 @@
     var mostrarIndice = function (abierto) {
       caja.classList.toggle('abierto', abierto);
       boton.setAttribute('aria-expanded', String(abierto));
+      if (!abierto) return;
+      // La lista se abre bajo la barra: si el índice está más abajo, se sube para que quepa completa
+      document.body.classList.remove('bajando');
+      if (caja.getBoundingClientRect().top > 72) window.scrollTo({ top: caja.offsetTop - 68, behavior: 'instant' });
     };
     boton.addEventListener('click', function () { mostrarIndice(!caja.classList.contains('abierto')); });
     indice.addEventListener('click', function (ev) { if (ev.target.closest('a')) mostrarIndice(false); });
