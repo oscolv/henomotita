@@ -8,11 +8,13 @@ Sitio web de referencia para el control y prevención del heno motita (*Tillands
 index.html                    Portada
 que-es.html, control.html…    Una página por tema (ver tabla)
 css/sitio.css                 Estilos de todas las páginas
-js/sitio.js                   Menú, niveles, calendario, filtro, formulario y enlaces antiguos
+js/sitio.js                   Menú, índice, niveles, calendario, filtro, formulario y enlaces antiguos
 images/                       Fotografías
 images/ilustraciones/         Logotipo e ilustraciones SVG
 gen_taller.py                 Generador de PDF para talleres de capacitación (ReportLab)
 taller-01-heno-motita.pdf     Taller 1: Primera campaña de control (30 min, 5 módulos + ZRE)
+404.html                      Página para direcciones que no existen
+robots.txt, sitemap.xml       Para buscadores
 DESIGN_RULES.md               Reglas de diseño
 wrangler.toml                 Configuración de Cloudflare Workers
 _headers                      Cabeceras de seguridad (CSP, X-Frame-Options, etc.)
@@ -27,10 +29,10 @@ El sitio es HTML estático, sin paso de compilación. La barra superior y el pie
 | Dirección | Contenido |
 |-----------|-----------|
 | `/` | Portada: clasificar una planta, niveles, cómo reconocerlo, cuándo y cómo quitarlo |
-| `/que-es` | Biología de *T. recurvata* y el problema en el valle |
-| `/control` | Métodos mecánico, químico, estacional, biológico y restauración; seguridad |
-| `/prevencion` | Los 5 pilares y los errores comunes |
-| `/brigadas` | Guía rápida, nivel de infestación, protocolo y taller en PDF |
+| `/que-es` | La planta, el daño al árbol y los municipios afectados |
+| `/control` | Elegir método, seguridad, retiro a mano, poda, bicarbonato, calendario, predios y control biológico |
+| `/prevencion` | Cinco acciones y ocho errores comunes |
+| `/brigadas` | Antes de salir, elegir el árbol, en el árbol, al terminar y taller en PDF |
 | `/decreto` | Zona de Restauración Ecológica Presa Endhó (DOF 26/09/2024) |
 | `/preguntas` | Preguntas frecuentes |
 | `/referencias` | Fuentes científicas e institucionales |
