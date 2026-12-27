@@ -5,30 +5,40 @@ Sitio web de referencia para el control y prevención del heno motita (*Tillands
 ## Estructura del proyecto
 
 ```
-index.html                    Sitio completo (una sola página, diez secciones)
-ZRE.png                       Mapa oficial de la Zona de Restauración Ecológica (DOF 26/09/2024)
+index.html                    Portada
+que-es.html, control.html…    Una página por tema (ver tabla)
+css/sitio.css                 Estilos de todas las páginas
+js/sitio.js                   Menú, niveles, calendario, filtro, formulario y enlaces antiguos
+images/                       Fotografías
+images/ilustraciones/         Logotipo e ilustraciones SVG
 gen_taller.py                 Generador de PDF para talleres de capacitación (ReportLab)
 taller-01-heno-motita.pdf     Taller 1: Primera campaña de control (30 min, 5 módulos + ZRE)
+DESIGN_RULES.md               Reglas de diseño
 wrangler.toml                 Configuración de Cloudflare Workers
 _headers                      Cabeceras de seguridad (CSP, X-Frame-Options, etc.)
-_redirects                    Redirecciones URL para Cloudflare Pages
+_redirects                    Redirecciones URL
 .github/workflows/deploy.yml  Despliegue automático vía GitHub Actions
 ```
 
-## Secciones del sitio
+El sitio es HTML estático, sin paso de compilación. La barra superior y el pie se repiten en cada archivo: un cambio en el menú se hace en las nueve páginas.
 
-| Sección | Contenido |
-|---------|-----------|
-| Inicio | Presentación y llamada a la acción |
-| ¿Qué es? | Biología de *T. recurvata*, rol dual epífito/parásito |
-| El problema | Escala del daño, hospederos afectados, dispersión |
-| Decreto ZRE | Zona de Restauración Ecológica Presa Endhó (DOF 26/09/2024) |
-| Métodos de control | Protocolos mecánico, químico y combinado |
-| Prevención | Manejo integrado, ventana óptima enero–abril |
-| Errores comunes | Mitos y errores que hacen fracasar una campaña |
-| Preguntas frecuentes | FAQ para brigadistas y ciudadanos |
-| Únete | Formulario de inscripción a brigadas de control |
-| Referencias | Fuentes científicas e institucionales |
+## Páginas del sitio
+
+| Dirección | Contenido |
+|-----------|-----------|
+| `/` | Portada: clasificar una planta, niveles, cómo reconocerlo, cuándo y cómo quitarlo |
+| `/que-es` | Biología de *T. recurvata* y el problema en el valle |
+| `/control` | Métodos mecánico, químico, estacional, biológico y restauración; seguridad |
+| `/prevencion` | Los 5 pilares y los errores comunes |
+| `/brigadas` | Guía rápida, nivel de infestación, protocolo y taller en PDF |
+| `/decreto` | Zona de Restauración Ecológica Presa Endhó (DOF 26/09/2024) |
+| `/preguntas` | Preguntas frecuentes |
+| `/referencias` | Fuentes científicas e institucionales |
+| `/unete` | Formulario de inscripción a brigadas |
+
+Los enlaces de la versión anterior (`/#metodos`, `/#zre`, etc.) llevan a la página nueva; la lista está en `js/sitio.js`.
+
+Para verlo en local con las mismas direcciones que en producción: `npx wrangler dev`.
 
 ## Despliegue
 
@@ -44,7 +54,7 @@ npx wrangler deploy
 
 ## Formulario de contacto
 
-El formulario usa [FormSubmit.co](https://formsubmit.co) sin backend propio. El endpoint está configurado en `index.html`:
+El formulario usa [FormSubmit.co](https://formsubmit.co) sin backend propio. El endpoint está configurado en `js/sitio.js`:
 
 ```js
 var FORM_ENDPOINT = 'https://formsubmit.co/ajax/...';
@@ -72,7 +82,7 @@ Genera `taller-01-heno-motita.pdf` con 6 páginas:
 
 ## Marco normativo
 
-El sitio incluye una sección dedicada al **Decreto de Zona de Restauración Ecológica de la Presa Endhó** (DOF 26/09/2024), que declara 36,637 ha del Valle del Mezquital como ZRE y nombra explícitamente al heno motita como especie invasora de control obligatorio en 8 municipios:
+El sitio incluye una página dedicada al **Decreto de Zona de Restauración Ecológica de la Presa Endhó** (DOF 26/09/2024), que declara 36,637 ha del Valle del Mezquital como ZRE y nombra explícitamente al heno motita como especie invasora de control obligatorio en 8 municipios:
 
 Atitalaquia · Atotonilco de Tula · Tepeji del Río · Tepetitlán · Tezontepec de Aldama · Tlahuelilpan · Tlaxcoapan · Tula de Allende
 

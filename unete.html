@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Únete a la brigada · Heno Motita</title>
+<meta name="description" content="Formas de participar y registro.">
+<link rel="canonical" href="https://henomotita.mx/unete">
+<link rel="icon" type="image/svg+xml" href="/images/ilustraciones/logo.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Asap:ital,wght@0,400;0,500;0,600;0,700;1,400&amp;family=Sansita:ital,wght@0,700;0,800;1,700&amp;display=swap">
+<link rel="stylesheet" href="/css/sitio.css">
+</head>
+<body class="sitio">
+<header class="barra">
+  <div class="barra-fila">
+    <a href="/" class="marca"><img src="/images/ilustraciones/logo.svg" width="38" height="38" alt=""><span>Heno Motita<small>Valle del Mezquital</small></span></a>
+    <nav id="menu" class="nav" aria-label="Principal">
+      <a href="/que-es">Qué es</a>
+      <a href="/control">Cómo quitarlo</a>
+      <a href="/brigadas">Brigadas</a>
+      <a href="/decreto">Decreto</a>
+      <a href="/referencias">Referencias</a>
+    </nav>
+    <button id="menu-boton" class="menu-boton" type="button" aria-expanded="false" aria-controls="menu">Menú</button>
+    <a class="cta" href="https://app.henomotita.mx">Clasificar</a>
+  </div>
+</header>
+
+<main>
+<section class="cabeza verde oscuro"><div class="ancho"><div><a class="volver" href="/">Inicio</a><h1>Súmate a una brigada</h1><p class="lead">No necesitas experiencia: hay trabajo en campo, monitoreo, talleres y logística.</p></div></div></section>
+
+<section id="unete" class="seccion blanco p-unete"><div class="ancho">
+<div>
+<div class="encabezado">
+<h2>Actúa. El Mezquite Necesita Tu Ayuda.</h2>
+<p>La próxima campaña de brigadas inicia pronto. Regístrate para recibir información sobre capacitación, materiales y coordinación en tu municipio.</p>
+</div>
+<div class="rejilla">
+<div class="tarjeta">
+<h4>Brigada Mecánica</h4>
+<p>Extracción con varilla corrugada y poda. Sin necesidad de experiencia previa.</p>
+</div>
+<div class="tarjeta">
+<h4>Aplicación Química</h4>
+<p>Aplicación de bicarbonato. Requiere capacitación básica en manejo de aspersoras.</p>
+</div>
+<div class="tarjeta">
+<h4>Campaña Estacional</h4>
+<p>Operaciones coordinadas en la ventana enero–abril, la más efectiva del año.</p>
+</div>
+<div class="tarjeta">
+<h4>Restauración Silvícola</h4>
+<p>Aclareo y poda estructural. Protección de 5–7 años para el arbolado.</p>
+</div>
+<div class="tarjeta">
+<h4>Monitoreo Ciudadano</h4>
+<p>Inspección visual y registro de infestaciones. Ideal para jóvenes y adultos mayores.</p>
+</div>
+<div class="tarjeta">
+<h4>Difusión Comunitaria</h4>
+<p>Capacitación en colonias y ejidos. Compartir esta información salva árboles.</p>
+</div>
+</div>
+<div>
+<h3>Regístrate para la Brigada</h3>
+<p>Te contactaremos con información sobre capacitación, fechas y materiales en tu municipio.</p>
+<div id="form-wrap">
+<form id="brigade-form" novalidate>
+<div>
+<div>
+<label for="nombre">Nombre completo *</label>
+<input id="nombre" name="nombre" placeholder="Tu nombre" required type="text">
+</div>
+<div>
+<label for="municipio">Municipio *</label>
+<select id="municipio" name="municipio" required>
+<option value="">Selecciona tu municipio</option>
+<optgroup label="Zona de Restauración Ecológica">
+<option>Tula de Allende</option>
+<option>Tepeji del Río</option>
+<option>Atitalaquia</option>
+<option>Atotonilco de Tula</option>
+<option>Tepetitlán</option>
+<option>Tezontepec de Aldama</option>
+<option>Tlahuelilpan</option>
+<option>Tlaxcoapan</option>
+</optgroup>
+<optgroup label="Otros municipios">
+<option>Ixmiquilpan</option>
+<option>Cardonal</option>
+<option>Tecozautla</option>
+<option>Otro municipio</option>
+</optgroup>
+</select>
+</div>
+<div>
+<label for="email">Correo electrónico *</label>
+<input id="email" name="email" placeholder="tu@correo.com" required type="email">
+</div>
+<div>
+<label for="telefono">Teléfono</label>
+<input id="telefono" name="telefono" placeholder="771 000 0000" type="tel">
+</div>
+<div>
+<label for="experiencia">¿Tienes experiencia previa?</label>
+<select id="experiencia" name="experiencia">
+<option value="ninguna">Ninguna — quiero aprender</option>
+<option value="algo">Algo — he participado antes</option>
+<option value="brigadista">Soy brigadista forestal</option>
+</select>
+</div>
+<div>
+<label>Tipo de participación (puedes elegir varios)</label>
+<div>
+<label>
+<input name="tipo" type="checkbox" value="campo"> Brigadas de campo (extracción directa)
+</label>
+<label>
+<input name="tipo" type="checkbox" value="monitoreo"> Monitoreo y registro de infestaciones
+</label>
+<label>
+<input name="tipo" type="checkbox" value="capacitacion"> Capacitación comunitaria
+</label>
+<label>
+<input name="tipo" type="checkbox" value="logistica"> Apoyo logístico (transporte, materiales)
+</label>
+</div>
+</div>
+<div>
+<label for="mensaje">Mensaje u observaciones</label>
+<textarea id="mensaje" name="mensaje" placeholder="¿Hay algo específico que quieras aportar o preguntar?"></textarea>
+</div>
+</div>
+<button type="submit">Registrarme en la Brigada →</button>
+<p class="nota-pie">
+Los datos proporcionados se usarán exclusivamente para coordinar la brigada de control de heno motita en el Valle del Mezquital. No se compartirán con terceros. Puedes solicitar su eliminación escribiendo a oon@azc.uam.mx.
+</p>
+<p id="form-error" class="form-error" role="alert"></p>
+</form>
+<div id="form-success" role="status" hidden><h3>¡Registro recibido!</h3>
+<p>Gracias por unirte. Te contactaremos antes de enero con información sobre la próxima campaña en <strong id="success-muni"></strong>.</p>
+<p>Mientras tanto, comparte esta página con tu comunidad.</p></div></div></div></div></div></section>
+</main>
+
+<footer class="oscuro pie-sitio"><div class="ancho">
+<div class="pie-cols"><div><p class="pie-marca">Heno Motita</p>
+<p>Guía científica de referencia para el control y prevención de <em>Tillandsia recurvata</em> en el Valle del Mezquital, Hidalgo, México. Información con respaldo en publicaciones científicas revisadas por pares.</p>
+<p>Para intervenciones en áreas forestales, consultar a CONAFOR Hidalgo — Gerencia de Sanidad Forestal.</p></div>
+<nav aria-label="Toda la guía">
+<a href="/que-es">Qué es y cómo daña</a>
+<a href="/control">Métodos de control</a>
+<a href="/prevencion">Prevención y errores</a>
+<a href="/brigadas">Guía para brigadas</a>
+<a href="/decreto">Decreto ZRE</a>
+<a href="/preguntas">Preguntas frecuentes</a>
+<a href="/referencias">Referencias</a>
+<a href="/unete">Únete a la brigada</a>
+<a href="https://app.henomotita.mx/mapa">Mapa público</a>
+<a href="/taller-01-heno-motita.pdf">Taller en PDF</a>
+</nav></div>
+<p class="pie-legal">Información basada en evidencia científica. Actualizado 2026. <strong>No sustituye asesoría técnica de CONAFOR o INIFAP.</strong> Versión de la guía: abril 2026 · Última actualización editorial: 27 de abril de 2026.</p>
+</div></footer>
+<script src="/js/sitio.js"></script>
+<script data-goatcounter="https://henomotita.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>
